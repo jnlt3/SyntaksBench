@@ -177,7 +177,7 @@ def check_for_engine_binary(out_path):
         return '%s.exe' % (out_path)
 
 def makefile_command(net_path, make_path, out_path, compiler):
-    return f"cargo rustc --release --bin syntaks -- -C target-cpu=native --emit link={out_path}".split()
+    return f"cargo rustc --release --bin {make_path} -- -C target-cpu=native --emit link={out_path}".split()
 
 
 def download_opening_book(book_sha, book_source, book_name):
